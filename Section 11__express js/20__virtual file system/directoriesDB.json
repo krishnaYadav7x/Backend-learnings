@@ -1,1 +1,26 @@
-[{"id":"0f61be43-9ee4-4074-8185-7f9e7d31ec36","name":"root","parentDir":null,"files":["5abcff89-32b0-42fd-9ceb-a8e185425f7b"],"directories":[]}]
+[
+  {
+    "id": 1,
+    "parentDirId": null,
+    "name": "root",
+    "files": [
+      "77ec5fe5-4709-4cdb-ada9-dbd3d6055bca",
+      "15976f5a-e54d-4ba4-a711-0562247bea63"
+    ],
+    "directories": ["3d9be06f-2780-473f-bcc8-e43a974e8a5b"]
+  },
+  {
+    "id": 2,
+    "parentDirId": null,
+    "name": "folder2",
+    "files": [],
+    "directories": []
+  },
+  {
+    "id": "3d9be06f-2780-473f-bcc8-e43a974e8a5b",
+    "parentDirId": 1,
+    "name": "krishnaFolder",
+    "files": [],
+    "directories": []
+  }
+]
