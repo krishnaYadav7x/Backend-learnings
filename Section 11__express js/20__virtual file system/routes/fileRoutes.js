@@ -13,8 +13,15 @@ router.get("{/:id}", (req, res) => {
 
   const fileData = filesData.find((file) => file.id === id);
   if (!fileData)
-    return res.status(404).json({ message: "Directory not found" });
+    return res.status(404).json({ message: "File not found" });
   const extension = path.extname(fileData.filename);
+  console.log(req.query.action)
+  if(req.query.action==='download'){
+    res.setHeader(
+      "Content-Disposition",
+      `attachment;filename = ${fileData.filename} `,
+    );
+  }
   res.sendFile(`${process.cwd()}/storage/${id}${extension}`);
 });
 

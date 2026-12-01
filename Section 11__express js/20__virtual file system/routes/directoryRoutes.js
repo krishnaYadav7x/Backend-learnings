@@ -6,7 +6,7 @@ const router = express.Router();
 
 router.get("{/:id}", (req, res) => {
   const id = req.params.id || directoriesData[0].id;
-  const dirData = directoriesData.find((dir) => dir.id === Number(id));
+  const dirData = directoriesData.find((dir) => dir.id ===id);
 
   const files = dirData.files.map((fileId) => {
     return filesData.find((file) => file.id === fileId);
