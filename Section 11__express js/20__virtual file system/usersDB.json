@@ -1,0 +1,23 @@
+[
+  {
+    "id": "eb18a0d8-1443-41f3-809f-21a0bcb70964",
+    "name": "krishna",
+    "email": "krishna@gmail.com",
+    "password": "1234",
+    "rootDirId": "b3f06376-e111-432f-8d1a-37add91876ad"
+  },
+  {
+    "id": "4d9b54b6-7fc0-45e2-840d-51552adb752b",
+    "name": "krishna",
+    "email": "krishnayadav@gmail.com",
+    "password": "1234",
+    "rootDirId": "fcbe7fc2-2fde-4ec1-92b8-a14544c57640"
+  },
+  {
+    "id": "65569a50-2594-4e59-bc65-5bb606af4988",
+    "name": "krishna7th",
+    "email": "krishnaty@gmail.com",
+    "password": "1234",
+    "rootDirId": "adb6919b-d32a-4bc5-88d1-28190d3bfdf4"
+  }
+]

@@ -1,25 +1,25 @@
 [
   {
-    "id": 1,
+    "id": "b3f06376-e111-432f-8d1a-37add91876ad",
+    "name": "root-krishna@gmail.com",
+    "userId": "eb18a0d8-1443-41f3-809f-21a0bcb70964",
     "parentDirId": null,
-    "name": "root",
-    "files": [
-      "77ec5fe5-4709-4cdb-ada9-dbd3d6055bca",
-      "15976f5a-e54d-4ba4-a711-0562247bea63"
-    ],
-    "directories": ["3d9be06f-2780-473f-bcc8-e43a974e8a5b"]
-  },
-  {
-    "id": 2,
-    "parentDirId": null,
-    "name": "folder2",
     "files": [],
     "directories": []
   },
   {
-    "id": "3d9be06f-2780-473f-bcc8-e43a974e8a5b",
-    "parentDirId": 1,
-    "name": "krishnaFolder",
+    "id": "fcbe7fc2-2fde-4ec1-92b8-a14544c57640",
+    "name": "root-krishnayadav@gmail.com",
+    "userId": "4d9b54b6-7fc0-45e2-840d-51552adb752b",
+    "parentDirId": null,
+    "files": [],
+    "directories": []
+  },
+  {
+    "id": "adb6919b-d32a-4bc5-88d1-28190d3bfdf4",
+    "name": "root-krishnaty@gmail.com",
+    "userId": "65569a50-2594-4e59-bc65-5bb606af4988",
+    "parentDirId": null,
     "files": [],
     "directories": []
   }
