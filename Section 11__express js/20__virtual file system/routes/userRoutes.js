@@ -49,7 +49,11 @@ router.post("/login", async (req, res, next) => {
   if (!user || user.password !== password)
     return res.status(404).json({ error: "Invalid credential" });
 
-  res.json({ message: "Logged in" });
+  res.cookie("uid", user.id,{
+    httpOnly:true,
+    maxAge:60*1000*60*24*7
+  });
+  res.status(200).json({message:"Logged in"})
 });
 
 export default router;

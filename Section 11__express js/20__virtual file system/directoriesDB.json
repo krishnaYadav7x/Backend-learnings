@@ -5,7 +5,7 @@
     "userId": "eb18a0d8-1443-41f3-809f-21a0bcb70964",
     "parentDirId": null,
     "files": [],
-    "directories": []
+    "directories": ["ad7fb0fe-76bc-4a70-8211-79a61f02317c"]
   },
   {
     "id": "fcbe7fc2-2fde-4ec1-92b8-a14544c57640",
@@ -20,6 +20,13 @@
     "name": "root-krishnaty@gmail.com",
     "userId": "65569a50-2594-4e59-bc65-5bb606af4988",
     "parentDirId": null,
+    "files": [],
+    "directories": []
+  },
+  {
+    "id": "ad7fb0fe-76bc-4a70-8211-79a61f02317c",
+    "parentDirId": "b3f06376-e111-432f-8d1a-37add91876ad",
+    "name": "New folder",
     "files": [],
     "directories": []
   }

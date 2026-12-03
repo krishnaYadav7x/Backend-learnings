@@ -1,10 +1,13 @@
 import express from "express";
+import cookieParser from "cookie-parser";
 import directoriesData from "../directoriesDB.json" with { type: "json" };
 import filesData from "../filesDB.json" with { type: "json" };
+import usersData from "../usersDB.json" with { type: "json" };
 import { rm, writeFile } from "node:fs/promises";
 const router = express.Router();
 
-router.get("{/:id}", (req, res) => {
+router.get("{/:id}",(req, res) => {
+
   const id = req.params.id || directoriesData[0].id;
   const dirData = directoriesData.find((dir) => dir.id ===id);
 
@@ -21,7 +24,7 @@ router.get("{/:id}", (req, res) => {
 router.post("{/:parentDirId}", async (req, res) => {
   const parentDirId = req.params.parentDirId || directoriesData[0].id;
   const parentDirData = directoriesData.find(
-    (dir) => dir.id === Number(parentDirId),
+    (dir) => dir.id === (parentDirId),
   );
   const name = req.headers.dirname || "New folder";
   const id = crypto.randomUUID();
